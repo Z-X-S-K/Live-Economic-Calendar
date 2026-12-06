@@ -8,189 +8,213 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:1288ed42-1ab8-52a2-a94f-658949a16cbb@live-economic-calendar
-DTSTAMP:20261205T195225Z
-DTSTART:20261130T144500Z
-DTEND:20261130T151500Z
-SUMMARY:USD Chicago PMI
-DESCRIPTION:Forecast: 54.2\nPrevious: 55.3\nActual: 未公布\nCurrency: USD\nI
- mpact: Low\n说明: 景气度数据；影响增长预期和风险偏好。\n备注: Forecast / Previous / Actual 会随 
- Forex Factory feed 更新；交易前请打开 URL 复核。
+UID:1e9bd5a8-0a9c-56e7-958d-6906d8e3474b@live-economic-calendar
+DTSTAMP:20261206T055048Z
+DTSTART:20261208T133000Z
+DTEND:20261208T140000Z
+SUMMARY:USD Revised Nonfarm Productivity q/q
+DESCRIPTION:Forecast: 4.3%\nPrevious: 3.6%\nActual: 未公布\nCurrency: USD\nI
+ mpact: Low\n说明: 劳动力市场核心数据；会影响美元、美债、黄金、股指。\n备注: Forecast / Previous / Act
+ ual 会随 Forex Factory feed 更新；交易前请打开 URL 复核。
 LOCATION:Forex Factory
 URL:https://www.forexfactory.com/calendar
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:30分钟后: USD Chicago PMI
+DESCRIPTION:30分钟后: USD Revised Nonfarm Productivity q/q
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT5M
 ACTION:DISPLAY
-DESCRIPTION:5分钟后: USD Chicago PMI
+DESCRIPTION:5分钟后: USD Revised Nonfarm Productivity q/q
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1dbbb333-e2e7-5284-a983-305148725333@live-economic-calendar
-DTSTAMP:20261205T195225Z
-DTSTART:20261201T144500Z
-DTEND:20261201T151500Z
-SUMMARY:USD Final Manufacturing PMI
-DESCRIPTION:Forecast: 54.5\nPrevious: 54.5\nActual: 未公布\nCurrency: USD\nI
- mpact: Low\n说明: 景气度数据；影响增长预期和风险偏好。\n备注: Forecast / Previous / Actual 会随 
- Forex Factory feed 更新；交易前请打开 URL 复核。
+UID:42c16048-034e-584a-bbe1-c48cb1230786@live-economic-calendar
+DTSTAMP:20261206T055048Z
+DTSTART:20261209T190000Z
+DTEND:20261209T193000Z
+SUMMARY:USD Federal Funds Rate
+DESCRIPTION:Forecast: 4.25%\nPrevious: 4.00%\nActual: 未公布\nCurrency: USD\
+ nImpact: High\n说明: 美联储政策事件；关注声明、点阵图、新闻发布会和市场预期差。\n备注: Forecast / Previou
+ s / Actual 会随 Forex Factory feed 更新；交易前请打开 URL 复核。
 LOCATION:Forex Factory
 URL:https://www.forexfactory.com/calendar
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:30分钟后: USD Final Manufacturing PMI
+DESCRIPTION:30分钟后: USD Federal Funds Rate
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT5M
 ACTION:DISPLAY
-DESCRIPTION:5分钟后: USD Final Manufacturing PMI
+DESCRIPTION:5分钟后: USD Federal Funds Rate
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c8bb8304-cc86-516d-854f-eea3952ab7e0@live-economic-calendar
-DTSTAMP:20261205T195225Z
-DTSTART:20261201T150000Z
-DTEND:20261201T153000Z
-SUMMARY:USD ISM Manufacturing PMI
-DESCRIPTION:Forecast: 55.0\nPrevious: 55.5\nActual: 未公布\nCurrency: USD\nI
- mpact: Medium\n说明: 景气度数据；影响增长预期和风险偏好。\n备注: Forecast / Previous / Actual 
- 会随 Forex Factory feed 更新；交易前请打开 URL 复核。
-LOCATION:Forex Factory
-URL:https://www.forexfactory.com/calendar
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:30分钟后: USD ISM Manufacturing PMI
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT5M
-ACTION:DISPLAY
-DESCRIPTION:5分钟后: USD ISM Manufacturing PMI
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f50a2bf7-154b-5032-a1b1-44e924a712f8@live-economic-calendar
-DTSTAMP:20261205T195225Z
-DTSTART:20261201T150000Z
-DTEND:20261201T153000Z
-SUMMARY:USD JOLTS Job Openings
-DESCRIPTION:Forecast: 7.44M\nPrevious: 7.52M\nActual: 未公布\nCurrency: USD\
- nImpact: Medium\n说明: 职位空缺数据；衡量劳动力市场紧张程度。\n备注: Forecast / Previous / Actu
- al 会随 Forex Factory feed 更新；交易前请打开 URL 复核。
-LOCATION:Forex Factory
-URL:https://www.forexfactory.com/calendar
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:30分钟后: USD JOLTS Job Openings
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT5M
-ACTION:DISPLAY
-DESCRIPTION:5分钟后: USD JOLTS Job Openings
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:955feed6-63d5-5bb5-baf6-364aa2d56859@live-economic-calendar
-DTSTAMP:20261205T195225Z
-DTSTART:20261201T150000Z
-DTEND:20261201T153000Z
-SUMMARY:USD FOMC Member Bowman Speaks
+UID:89c86f3d-5440-5ffc-971f-b95aa77fe674@live-economic-calendar
+DTSTAMP:20261206T055048Z
+DTSTART:20261209T190000Z
+DTEND:20261209T193000Z
+SUMMARY:USD FOMC Economic Projections
 DESCRIPTION:Forecast: Forex Factory 当天页面为准\nPrevious: Forex Factory 当天页面为
- 准\nActual: 未公布\nCurrency: USD\nImpact: Low\n说明: 美联储政策事件；关注声明、点阵图、新闻发布会和市
- 场预期差。\n备注: Forecast / Previous / Actual 会随 Forex Factory feed 更新；交易前请打开 
- URL 复核。
+ 准\nActual: 未公布\nCurrency: USD\nImpact: High\n说明: 美联储政策事件；关注声明、点阵图、新闻发布会和
+ 市场预期差。\n备注: Forecast / Previous / Actual 会随 Forex Factory feed 更新；交易前请打开
+  URL 复核。
 LOCATION:Forex Factory
 URL:https://www.forexfactory.com/calendar
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:30分钟后: USD FOMC Member Bowman Speaks
+DESCRIPTION:30分钟后: USD FOMC Economic Projections
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT5M
 ACTION:DISPLAY
-DESCRIPTION:5分钟后: USD FOMC Member Bowman Speaks
+DESCRIPTION:5分钟后: USD FOMC Economic Projections
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:791620fe-5b9f-5a20-95f9-24f9d34eaad3@live-economic-calendar
-DTSTAMP:20261205T195225Z
-DTSTART:20261201T150000Z
-DTEND:20261201T153000Z
-SUMMARY:USD ISM Manufacturing Prices
-DESCRIPTION:Forecast: 71.4\nPrevious: 75.2\nActual: 未公布\nCurrency: USD\nI
- mpact: Low\n说明: 景气度数据；影响增长预期和风险偏好。\n备注: Forecast / Previous / Actual 会随 
- Forex Factory feed 更新；交易前请打开 URL 复核。
+UID:746afd26-fe45-576d-93fc-2e2fb8046ae9@live-economic-calendar
+DTSTAMP:20261206T055048Z
+DTSTART:20261209T190000Z
+DTEND:20261209T193000Z
+SUMMARY:USD FOMC Statement
+DESCRIPTION:Forecast: Forex Factory 当天页面为准\nPrevious: Forex Factory 当天页面为
+ 准\nActual: 未公布\nCurrency: USD\nImpact: High\n说明: 美联储政策事件；关注声明、点阵图、新闻发布会和
+ 市场预期差。\n备注: Forecast / Previous / Actual 会随 Forex Factory feed 更新；交易前请打开
+  URL 复核。
 LOCATION:Forex Factory
 URL:https://www.forexfactory.com/calendar
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:30分钟后: USD ISM Manufacturing Prices
+DESCRIPTION:30分钟后: USD FOMC Statement
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT5M
 ACTION:DISPLAY
-DESCRIPTION:5分钟后: USD ISM Manufacturing Prices
+DESCRIPTION:5分钟后: USD FOMC Statement
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:35c5778f-7dae-591e-9d87-ad0f5b636002@live-economic-calendar
-DTSTAMP:20261205T195225Z
-DTSTART:20261201T150200Z
-DTEND:20261201T153200Z
-SUMMARY:USD RCM/TIPP Economic Optimism
-DESCRIPTION:Forecast: 49.3\nPrevious: 48.5\nActual: 未公布\nCurrency: USD\nI
- mpact: Low\n说明: 景气度数据；影响增长预期和风险偏好。\n备注: Forecast / Previous / Actual 会随 
- Forex Factory feed 更新；交易前请打开 URL 复核。
+UID:9e59031e-3027-542c-9cd1-013a079354e9@live-economic-calendar
+DTSTAMP:20261206T055048Z
+DTSTART:20261209T193000Z
+DTEND:20261209T200000Z
+SUMMARY:USD FOMC Press Conference
+DESCRIPTION:Forecast: Forex Factory 当天页面为准\nPrevious: Forex Factory 当天页面为
+ 准\nActual: 未公布\nCurrency: USD\nImpact: High\n说明: 美联储政策事件；关注声明、点阵图、新闻发布会和
+ 市场预期差。\n备注: Forecast / Previous / Actual 会随 Forex Factory feed 更新；交易前请打开
+  URL 复核。
 LOCATION:Forex Factory
 URL:https://www.forexfactory.com/calendar
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:30分钟后: USD RCM/TIPP Economic Optimism
+DESCRIPTION:30分钟后: USD FOMC Press Conference
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT5M
 ACTION:DISPLAY
-DESCRIPTION:5分钟后: USD RCM/TIPP Economic Optimism
+DESCRIPTION:5分钟后: USD FOMC Press Conference
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:f37982c2-0a8b-51cd-88c9-0ed3d07e1e96@live-economic-calendar
-DTSTAMP:20261205T195225Z
-DTSTART:20261202T131500Z
-DTEND:20261202T134500Z
-SUMMARY:USD ADP Non-Farm Employment Change
-DESCRIPTION:Forecast: 80K\nPrevious: 86K\nActual: 未公布\nCurrency: USD\nImp
- act: Low\n说明: 劳动力市场核心数据；会影响美元、美债、黄金、股指。\n备注: Forecast / Previous / Actua
- l 会随 Forex Factory feed 更新；交易前请打开 URL 复核。
+UID:bf0d8bfa-1a30-5a96-bc49-9a3f1637e40f@live-economic-calendar
+DTSTAMP:20261206T055048Z
+DTSTART:20261210T133000Z
+DTEND:20261210T140000Z
+SUMMARY:USD Core CPI m/m
+DESCRIPTION:Forecast: 0.2%\nPrevious: 0.3%\nActual: 未公布\nCurrency: USD\nI
+ mpact: High\n说明: 通胀核心数据；高于预期通常推高美元和美债收益率，压制黄金/风险资产，具体取决于市场定价。\n备注: Forec
+ ast / Previous / Actual 会随 Forex Factory feed 更新；交易前请打开 URL 复核。
 LOCATION:Forex Factory
 URL:https://www.forexfactory.com/calendar
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:30分钟后: USD ADP Non-Farm Employment Change
+DESCRIPTION:30分钟后: USD Core CPI m/m
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT5M
 ACTION:DISPLAY
-DESCRIPTION:5分钟后: USD ADP Non-Farm Employment Change
+DESCRIPTION:5分钟后: USD Core CPI m/m
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:540a8a4e-911d-53ef-814c-466516cd1017@live-economic-calendar
-DTSTAMP:20261205T195225Z
-DTSTART:20261203T133000Z
-DTEND:20261203T140000Z
+UID:8e67adac-6b0e-5281-b638-47e8b6770172@live-economic-calendar
+DTSTAMP:20261206T055048Z
+DTSTART:20261210T133000Z
+DTEND:20261210T140000Z
+SUMMARY:USD Core CPI y/y
+DESCRIPTION:Forecast: 2.9%\nPrevious: 2.6%\nActual: 未公布\nCurrency: USD\nI
+ mpact: High\n说明: 通胀核心数据；高于预期通常推高美元和美债收益率，压制黄金/风险资产，具体取决于市场定价。\n备注: Forec
+ ast / Previous / Actual 会随 Forex Factory feed 更新；交易前请打开 URL 复核。
+LOCATION:Forex Factory
+URL:https://www.forexfactory.com/calendar
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:30分钟后: USD Core CPI y/y
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:5分钟后: USD Core CPI y/y
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9884f332-fe42-5176-93a7-912a20ea83b6@live-economic-calendar
+DTSTAMP:20261206T055048Z
+DTSTART:20261210T133000Z
+DTEND:20261210T140000Z
+SUMMARY:USD CPI m/m
+DESCRIPTION:Forecast: -0.1%\nPrevious: 0.4%\nActual: 未公布\nCurrency: USD\n
+ Impact: High\n说明: 通胀核心数据；高于预期通常推高美元和美债收益率，压制黄金/风险资产，具体取决于市场定价。\n备注: Fore
+ cast / Previous / Actual 会随 Forex Factory feed 更新；交易前请打开 URL 复核。
+LOCATION:Forex Factory
+URL:https://www.forexfactory.com/calendar
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:30分钟后: USD CPI m/m
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:5分钟后: USD CPI m/m
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c67ed23a-52d3-5cad-8a1f-1babdf729893@live-economic-calendar
+DTSTAMP:20261206T055048Z
+DTSTART:20261210T133000Z
+DTEND:20261210T140000Z
+SUMMARY:USD CPI y/y
+DESCRIPTION:Forecast: 3.7%\nPrevious: 3.7%\nActual: 未公布\nCurrency: USD\nI
+ mpact: High\n说明: 通胀核心数据；高于预期通常推高美元和美债收益率，压制黄金/风险资产，具体取决于市场定价。\n备注: Forec
+ ast / Previous / Actual 会随 Forex Factory feed 更新；交易前请打开 URL 复核。
+LOCATION:Forex Factory
+URL:https://www.forexfactory.com/calendar
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:30分钟后: USD CPI y/y
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:5分钟后: USD CPI y/y
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:da8fa357-95a5-5c30-ab8d-6e6bf1fc1042@live-economic-calendar
+DTSTAMP:20261206T055048Z
+DTSTART:20261210T133000Z
+DTEND:20261210T140000Z
 SUMMARY:USD Unemployment Claims
-DESCRIPTION:Forecast: 192K\nPrevious: 189K\nActual: 未公布\nCurrency: USD\nI
+DESCRIPTION:Forecast: 193K\nPrevious: 181K\nActual: 未公布\nCurrency: USD\nI
  mpact: Low\n说明: 劳动力市场核心数据；会影响美元、美债、黄金、股指。\n备注: Forecast / Previous / Act
  ual 会随 Forex Factory feed 更新；交易前请打开 URL 复核。
 LOCATION:Forex Factory
@@ -207,113 +231,95 @@ DESCRIPTION:5分钟后: USD Unemployment Claims
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2977bd40-ed13-5282-bf08-f084fbae15b1@live-economic-calendar
-DTSTAMP:20261205T195225Z
-DTSTART:20261203T144500Z
-DTEND:20261203T151500Z
-SUMMARY:USD Final Services PMI
-DESCRIPTION:Forecast: 54.7\nPrevious: 54.7\nActual: 未公布\nCurrency: USD\nI
- mpact: Low\n说明: 景气度数据；影响增长预期和风险偏好。\n备注: Forecast / Previous / Actual 会随 
- Forex Factory feed 更新；交易前请打开 URL 复核。
+UID:6b9a7e60-9d2d-58c1-b808-a599f1902043@live-economic-calendar
+DTSTAMP:20261206T055048Z
+DTSTART:20261211T144000Z
+DTEND:20261211T151000Z
+SUMMARY:USD FOMC Member Barkin Speaks
+DESCRIPTION:Forecast: Forex Factory 当天页面为准\nPrevious: Forex Factory 当天页面为
+ 准\nActual: 未公布\nCurrency: USD\nImpact: Low\n说明: 美联储政策事件；关注声明、点阵图、新闻发布会和市
+ 场预期差。\n备注: Forecast / Previous / Actual 会随 Forex Factory feed 更新；交易前请打开 
+ URL 复核。
 LOCATION:Forex Factory
 URL:https://www.forexfactory.com/calendar
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:30分钟后: USD Final Services PMI
+DESCRIPTION:30分钟后: USD FOMC Member Barkin Speaks
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT5M
 ACTION:DISPLAY
-DESCRIPTION:5分钟后: USD Final Services PMI
+DESCRIPTION:5分钟后: USD FOMC Member Barkin Speaks
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:570ebb77-b987-53ee-9392-c7b06a813621@live-economic-calendar
-DTSTAMP:20261205T195225Z
-DTSTART:20261203T150000Z
-DTEND:20261203T153000Z
-SUMMARY:USD ISM Services PMI
-DESCRIPTION:Forecast: 54.6\nPrevious: 54.5\nActual: 未公布\nCurrency: USD\nI
- mpact: Medium\n说明: 景气度数据；影响增长预期和风险偏好。\n备注: Forecast / Previous / Actual 
- 会随 Forex Factory feed 更新；交易前请打开 URL 复核。
+UID:7e55a8ac-f3c2-5f9c-8fb3-195fc29f1bd4@live-economic-calendar
+DTSTAMP:20261206T055048Z
+DTSTART:20261211T144000Z
+DTEND:20261211T151000Z
+SUMMARY:USD FOMC Member Goolsbee Speaks
+DESCRIPTION:Forecast: Forex Factory 当天页面为准\nPrevious: Forex Factory 当天页面为
+ 准\nActual: 未公布\nCurrency: USD\nImpact: Low\n说明: 美联储政策事件；关注声明、点阵图、新闻发布会和市
+ 场预期差。\n备注: Forecast / Previous / Actual 会随 Forex Factory feed 更新；交易前请打开 
+ URL 复核。
 LOCATION:Forex Factory
 URL:https://www.forexfactory.com/calendar
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:30分钟后: USD ISM Services PMI
+DESCRIPTION:30分钟后: USD FOMC Member Goolsbee Speaks
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT5M
 ACTION:DISPLAY
-DESCRIPTION:5分钟后: USD ISM Services PMI
+DESCRIPTION:5分钟后: USD FOMC Member Goolsbee Speaks
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a4d498e0-b997-5041-b2c8-049fb152f820@live-economic-calendar
-DTSTAMP:20261205T195225Z
-DTSTART:20261204T133000Z
-DTEND:20261204T140000Z
-SUMMARY:USD Average Hourly Earnings m/m
-DESCRIPTION:Forecast: 0.3%\nPrevious: 0.4%\nActual: 未公布\nCurrency: USD\nI
- mpact: High\n说明: High impact macro event；实际影响取决于结果与市场预期差。\n备注: Forecast 
- / Previous / Actual 会随 Forex Factory feed 更新；交易前请打开 URL 复核。
+UID:162eb425-ca06-5003-8819-0b53848af93b@live-economic-calendar
+DTSTAMP:20261206T055048Z
+DTSTART:20261211T190000Z
+DTEND:20261211T193000Z
+SUMMARY:USD FOMC Member Waller Speaks
+DESCRIPTION:Forecast: Forex Factory 当天页面为准\nPrevious: Forex Factory 当天页面为
+ 准\nActual: 未公布\nCurrency: USD\nImpact: Medium\n说明: 美联储政策事件；关注声明、点阵图、新闻发布
+ 会和市场预期差。\n备注: Forecast / Previous / Actual 会随 Forex Factory feed 更新；交易前请
+ 打开 URL 复核。
 LOCATION:Forex Factory
 URL:https://www.forexfactory.com/calendar
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:30分钟后: USD Average Hourly Earnings m/m
+DESCRIPTION:30分钟后: USD FOMC Member Waller Speaks
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT5M
 ACTION:DISPLAY
-DESCRIPTION:5分钟后: USD Average Hourly Earnings m/m
+DESCRIPTION:5分钟后: USD FOMC Member Waller Speaks
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:f2170bf3-afe7-5fa5-bae1-0e532447b361@live-economic-calendar
-DTSTAMP:20261205T195225Z
-DTSTART:20261204T133000Z
-DTEND:20261204T140000Z
-SUMMARY:USD Non-Farm Employment Change
-DESCRIPTION:Forecast: 92K\nPrevious: 165K\nActual: 未公布\nCurrency: USD\nIm
- pact: High\n说明: 劳动力市场核心数据；会影响美元、美债、黄金、股指。\n备注: Forecast / Previous / Act
- ual 会随 Forex Factory feed 更新；交易前请打开 URL 复核。
+UID:a95d35c4-d9e6-5b1c-acd4-d3b29b65842c@live-economic-calendar
+DTSTAMP:20261206T055048Z
+DTSTART:20261211T191500Z
+DTEND:20261211T194500Z
+SUMMARY:USD FOMC Member Cook Speaks
+DESCRIPTION:Forecast: Forex Factory 当天页面为准\nPrevious: Forex Factory 当天页面为
+ 准\nActual: 未公布\nCurrency: USD\nImpact: Low\n说明: 美联储政策事件；关注声明、点阵图、新闻发布会和市
+ 场预期差。\n备注: Forecast / Previous / Actual 会随 Forex Factory feed 更新；交易前请打开 
+ URL 复核。
 LOCATION:Forex Factory
 URL:https://www.forexfactory.com/calendar
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:30分钟后: USD Non-Farm Employment Change
+DESCRIPTION:30分钟后: USD FOMC Member Cook Speaks
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT5M
 ACTION:DISPLAY
-DESCRIPTION:5分钟后: USD Non-Farm Employment Change
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:e4a92550-577e-5740-a2e1-fd59d6efa84f@live-economic-calendar
-DTSTAMP:20261205T195225Z
-DTSTART:20261204T133000Z
-DTEND:20261204T140000Z
-SUMMARY:USD Unemployment Rate
-DESCRIPTION:Forecast: 4.1%\nPrevious: 4.1%\nActual: 未公布\nCurrency: USD\nI
- mpact: High\n说明: 劳动力市场核心数据；会影响美元、美债、黄金、股指。\n备注: Forecast / Previous / Ac
- tual 会随 Forex Factory feed 更新；交易前请打开 URL 复核。
-LOCATION:Forex Factory
-URL:https://www.forexfactory.com/calendar
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:30分钟后: USD Unemployment Rate
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT5M
-ACTION:DISPLAY
-DESCRIPTION:5分钟后: USD Unemployment Rate
+DESCRIPTION:5分钟后: USD FOMC Member Cook Speaks
 END:VALARM
 END:VEVENT
 END:VCALENDAR
