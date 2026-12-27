@@ -8,100 +8,57 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:503bd086-6e1b-575a-8b40-f3f6a08236a4@live-economic-calendar
-DTSTAMP:20261227T042146Z
-DTSTART:20261222T150000Z
-DTEND:20261222T153000Z
-SUMMARY:USD CB Consumer Confidence
-DESCRIPTION:Forecast: 101.6\nPrevious: 103.3\nActual: 未公布\nCurrency: USD\
- nImpact: Medium\n说明: High impact macro event；实际影响取决于结果与市场预期差。\n备注: Forec
- ast / Previous / Actual 会随 Forex Factory feed 更新；交易前请打开 URL 复核。
+UID:fe8ad072-55cd-5830-a478-46d100b22860@live-economic-calendar
+DTSTAMP:20261227T124046Z
+DTSTART:20261230T144500Z
+DTEND:20261230T151500Z
+SUMMARY:USD Chicago PMI
+DESCRIPTION:Forecast: 56.1\nPrevious: 57.4\nActual: 未公布\nCurrency: USD\nI
+ mpact: Low\n说明: 景气度数据；影响增长预期和风险偏好。\n备注: Forecast / Previous / Actual 会随 
+ Forex Factory feed 更新；交易前请打开 URL 复核。
 LOCATION:Forex Factory
 URL:https://www.forexfactory.com/calendar
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:30分钟后: USD CB Consumer Confidence
+DESCRIPTION:30分钟后: USD Chicago PMI
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT5M
 ACTION:DISPLAY
-DESCRIPTION:5分钟后: USD CB Consumer Confidence
+DESCRIPTION:5分钟后: USD Chicago PMI
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9e59744c-1ef1-5c4d-9bb2-2a6bf134c51d@live-economic-calendar
-DTSTAMP:20261227T042146Z
-DTSTART:20261223T133000Z
-DTEND:20261223T140000Z
-SUMMARY:USD Core PCE Price Index m/m
-DESCRIPTION:Forecast: 0.2%\nPrevious: 0.3%\nActual: 未公布\nCurrency: USD\nI
- mpact: High\n说明: Fed 更重视的通胀指标之一；Core PCE 对利率预期影响较大。\n备注: Forecast / Prev
- ious / Actual 会随 Forex Factory feed 更新；交易前请打开 URL 复核。
+UID:efa46d51-cad5-5a5c-bb2b-6ebfb769c761@live-economic-calendar
+DTSTAMP:20261227T124046Z
+DTSTART:20261230T190000Z
+DTEND:20261230T193000Z
+SUMMARY:USD FOMC Meeting Minutes
+DESCRIPTION:Forecast: Forex Factory 当天页面为准\nPrevious: Forex Factory 当天页面为
+ 准\nActual: 未公布\nCurrency: USD\nImpact: High\n说明: 美联储政策事件；关注声明、点阵图、新闻发布会和
+ 市场预期差。\n备注: Forecast / Previous / Actual 会随 Forex Factory feed 更新；交易前请打开
+  URL 复核。
 LOCATION:Forex Factory
 URL:https://www.forexfactory.com/calendar
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:30分钟后: USD Core PCE Price Index m/m
+DESCRIPTION:30分钟后: USD FOMC Meeting Minutes
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT5M
 ACTION:DISPLAY
-DESCRIPTION:5分钟后: USD Core PCE Price Index m/m
+DESCRIPTION:5分钟后: USD FOMC Meeting Minutes
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8fbfb8cb-dd9c-5975-8245-56cde363c324@live-economic-calendar
-DTSTAMP:20261227T042146Z
-DTSTART:20261223T133000Z
-DTEND:20261223T140000Z
-SUMMARY:USD Final GDP q/q
-DESCRIPTION:Forecast: 4.3%\nPrevious: 4.3%\nActual: 未公布\nCurrency: USD\nI
- mpact: High\n说明: 增长端核心数据；显著偏离预期会影响美元、收益率和指数。\n备注: Forecast / Previous / 
- Actual 会随 Forex Factory feed 更新；交易前请打开 URL 复核。
-LOCATION:Forex Factory
-URL:https://www.forexfactory.com/calendar
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:30分钟后: USD Final GDP q/q
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT5M
-ACTION:DISPLAY
-DESCRIPTION:5分钟后: USD Final GDP q/q
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:02b3f4f2-fc07-5ca1-9ba8-f35a9825a866@live-economic-calendar
-DTSTAMP:20261227T042146Z
-DTSTART:20261223T133000Z
-DTEND:20261223T140000Z
-SUMMARY:USD Final GDP Price Index q/q
-DESCRIPTION:Forecast: 1.9%\nPrevious: 1.9%\nActual: 未公布\nCurrency: USD\nI
- mpact: Medium\n说明: 增长端核心数据；显著偏离预期会影响美元、收益率和指数。\n备注: Forecast / Previous 
- / Actual 会随 Forex Factory feed 更新；交易前请打开 URL 复核。
-LOCATION:Forex Factory
-URL:https://www.forexfactory.com/calendar
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:30分钟后: USD Final GDP Price Index q/q
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT5M
-ACTION:DISPLAY
-DESCRIPTION:5分钟后: USD Final GDP Price Index q/q
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:b14e8686-e9d8-5545-b228-f33e09fe6324@live-economic-calendar
-DTSTAMP:20261227T042146Z
-DTSTART:20261223T133000Z
-DTEND:20261223T140000Z
+UID:c3e5a5d6-f289-5d9e-ab82-b76442fb8098@live-economic-calendar
+DTSTAMP:20261227T124046Z
+DTSTART:20261231T133000Z
+DTEND:20261231T140000Z
 SUMMARY:USD Unemployment Claims
-DESCRIPTION:Forecast: 190K\nPrevious: 181K\nActual: 未公布\nCurrency: USD\nI
+DESCRIPTION:Forecast: 189K\nPrevious: 181K\nActual: 未公布\nCurrency: USD\nI
  mpact: Low\n说明: 劳动力市场核心数据；会影响美元、美债、黄金、股指。\n备注: Forecast / Previous / Act
  ual 会随 Forex Factory feed 更新；交易前请打开 URL 复核。
 LOCATION:Forex Factory
